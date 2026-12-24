@@ -182,6 +182,11 @@ class TestIsUrl(unittest.TestCase):
             "news:comp.infosystems.www.servers.unix",
             v.is_url("news:comp.infosystems.www.servers.unix"),
         )
+        nano_uri = (
+            "nano:nano_3wm37qz19zhei7nzscjcopbrbnnachs4p1gnwo5"
+            "oroi3qonw6inwgoeuufdp?amount=1000"
+        )
+        self.assertEqual(nano_uri, v.is_url(nano_uri))
         self.assertEqual(
             "telnet://192.0.2.16:80/",
             v.is_url(

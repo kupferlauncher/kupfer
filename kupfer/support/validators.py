@@ -174,6 +174,7 @@ _schema_wo_netloc = {
     "maps",
     "market",
     "message",
+    "nano",
     "nntp",
     "news",
     "skype",
